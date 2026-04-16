@@ -1,0 +1,8 @@
+fastmcp
+streamlit
+pandas
+dotenv
+requests
+langchain_huggingface
+serpapi
+wikipedia
